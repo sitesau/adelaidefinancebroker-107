@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1060,
+  "structure": "umbrella",
+  "slug": "adelaidefinancebroker-107",
+  "project": "finance-brokers-adelaide-cost-guide-18683b6978c438932d2362df2ce",
+  "parent_t1_ref": "adelaidefinancebroker-153",
+  "node_role": "feeder",
+  "money_target": "adelaidefinancebroker.com.au",
+  "primary_kw": "finance brokers adelaide cost guide",
+  "intended_url": "https://aumedia.neocities.org/finance-brokers-adelaide-cost-guide-18683b6978c438932d2362df2ce/",
+  "tier": "T2",
+  "writeback_nonce": "9ac2634a66590173",
+  "links": [
+    {
+      "target_url": "http://finance-brokers-adelaide-fees-explained-b69a40c02d01e80fec932f3.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "the full guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "generic"
+    }
+  ]
+}
